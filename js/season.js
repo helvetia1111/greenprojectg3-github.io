@@ -217,12 +217,22 @@ export function disableSeason(dis) {
  	cmbStartDa.disabled = dis
   	cmbStopMo.disabled = dis
   	cmbStopDa.disabled = dis
-	/*
-  	checkMixSeason1.disabled = dis
-  	checkMixSeason2.disabled = dis
-  	checkMixSeason3.disabled = dis
-  	checkMixSeason4.disabled = dis
-	*/
+  	checkMixSeason11.disabled = dis
+	checkMixSeason21.disabled = dis
+	checkMixSeason31.disabled = dis
+	checkMixSeason41.disabled = dis
+  	checkMixSeason12.disabled = dis
+	checkMixSeason22.disabled = dis
+	checkMixSeason32.disabled = dis
+	checkMixSeason42.disabled = dis
+  	checkMixSeason13.disabled = dis
+	checkMixSeason23.disabled = dis
+	checkMixSeason33.disabled = dis
+	checkMixSeason43.disabled = dis
+  	checkMixSeason14.disabled = dis
+	checkMixSeason24.disabled = dis
+	checkMixSeason34.disabled = dis
+	checkMixSeason44.disabled = dis
   	cmbStartHH1.disabled = dis
   	cmbStartMM1.disabled = dis
   	cmbStartHH2.disabled = dis
