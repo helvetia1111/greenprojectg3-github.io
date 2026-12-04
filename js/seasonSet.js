@@ -355,10 +355,10 @@ btnSetSeason1.addEventListener("click", function(event) {
 		return writeCmdRead(124) // mix_season
 	})
   	.then(_ => {
-		return readUi8()
+		return readUi16()
 	})
-	.then(ui8 => {
-		Season.setMixSeason(ui8)
+	.then(ui16 => {
+		Season.setMixSeason(ui16)
 		if (gType == 0) {
 			return writeCmdRead(30) // start1_1_or_end
 		}
@@ -459,10 +459,10 @@ btnSetSeason2.addEventListener("click", function(event) {
 		return writeCmdRead(124) // mix_season
 	})
   	.then(_ => {
-		return readUi8()
+		return readUi16()
 	})
-	.then(ui8 => {
-		Season.setMixSeason(ui8)
+	.then(ui16 => {
+		Season.setMixSeason(ui16)
 		if (gType == 0) {
 			return writeCmdRead(54) // start1_2
 		}
@@ -563,10 +563,10 @@ btnSetSeason3.addEventListener("click", function(event) {
 		return writeCmdRead(124) // mix_season
 	})
   	.then(_ => {
-		return readUi8()
+		return readUi16()
 	})
-	.then(ui8 => {
-		Season.setMixSeason(ui8)
+	.then(ui16 => {
+		Season.setMixSeason(ui16)
 		if (gType == 0) {
 			return writeCmdRead(78) // start1_3
 		}
@@ -667,10 +667,10 @@ btnSetSeason4.addEventListener("click", function(event) {
 		return writeCmdRead(124) // mix_season
 	})
   	.then(_ => {
-		return readUi8()
+		return readUi16()
 	})
-	.then(ui8 => {
-		Season.setMixSeason(ui8)
+	.then(ui16 => {
+		Season.setMixSeason(ui16)
 		if (gType == 0) {
 			return writeCmdRead(102) // start1_4
 		}
@@ -810,7 +810,7 @@ btnSeasonSet.addEventListener("click", function(event) {
 	})
 	.then(_ => {
 		let mix_season = Season.getMixSeason()
-		return writeUi8(mix_season)
+		return writeUi16(mix_season)
 	})
 	.then(_ => {
 		return writeCmdWrite(124) // mix_season
