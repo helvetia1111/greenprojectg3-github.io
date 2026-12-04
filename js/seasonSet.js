@@ -14,6 +14,7 @@ function dispSeasonSet() {
   	season1.style.display = 'block'
   	season2.style.display = 'block'
   	season3.style.display = 'block'
+	season40.style.display = 'block'
   	if (gSeasonNum == 0) {
     	season41.style.display = 'block'
   	}
