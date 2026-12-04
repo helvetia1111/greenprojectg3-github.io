@@ -2,12 +2,22 @@ const cmbStartMo = document.getElementById('startMo')
 const cmbStartDa = document.getElementById('startDa')
 const cmbStopMo = document.getElementById('stopMo')
 const cmbStopDa = document.getElementById('stopDa')
-/*
-const checkMixSeason1 = document.getElementById('mixSeason1')
-const checkMixSeason2 = document.getElementById('mixSeason2')
-const checkMixSeason3 = document.getElementById('mixSeason3')
-const checkMixSeason4 = document.getElementById('mixSeason4')
-*/
+const checkMixSeason11 = document.getElementById('mixSeason11')
+const checkMixSeason12 = document.getElementById('mixSeason12')
+const checkMixSeason13 = document.getElementById('mixSeason13')
+const checkMixSeason14 = document.getElementById('mixSeason14')
+const checkMixSeason21 = document.getElementById('mixSeason21')
+const checkMixSeason22 = document.getElementById('mixSeason22')
+const checkMixSeason23 = document.getElementById('mixSeason23')
+const checkMixSeason24 = document.getElementById('mixSeason24')
+const checkMixSeason31 = document.getElementById('mixSeason31')
+const checkMixSeason32 = document.getElementById('mixSeason32')
+const checkMixSeason33 = document.getElementById('mixSeason33')
+const checkMixSeason34 = document.getElementById('mixSeason34')
+const checkMixSeason41 = document.getElementById('mixSeason41')
+const checkMixSeason42 = document.getElementById('mixSeason42')
+const checkMixSeason43 = document.getElementById('mixSeason43')
+const checkMixSeason44 = document.getElementById('mixSeason44')
 const cmbStartHH1 = document.getElementById('startHH1')
 const cmbStartMM1 = document.getElementById('startMM1')
 const cmbStartHH2 = document.getElementById('startHH2')
@@ -54,31 +64,80 @@ export function getStopDa() {
 }
 
 export function setMixSeason(check) {
-	/*
-	checkMixSeason1.checked = ((check & 0x01) != 0)
-    checkMixSeason2.checked = ((check & 0x02) != 0)
-    checkMixSeason3.checked = ((check & 0x04) != 0)
-    checkMixSeason4.checked = ((check & 0x08) != 0)
-	*/
+	checkMixSeason11.checked = ((check & 0x0001) != 0)
+    checkMixSeason21.checked = ((check & 0x0002) != 0)
+    checkMixSeason31.checked = ((check & 0x0004) != 0)
+    checkMixSeason41.checked = ((check & 0x0008) != 0)
+	checkMixSeason12.checked = ((check & 0x0010) != 0)
+    checkMixSeason22.checked = ((check & 0x0020) != 0)
+    checkMixSeason32.checked = ((check & 0x0040) != 0)
+    checkMixSeason42.checked = ((check & 0x0080) != 0)
+	checkMixSeason13.checked = ((check & 0x0100) != 0)
+    checkMixSeason23.checked = ((check & 0x0200) != 0)
+    checkMixSeason33.checked = ((check & 0x0400) != 0)
+    checkMixSeason43.checked = ((check & 0x0800) != 0)
+	checkMixSeason14.checked = ((check & 0x1000) != 0)
+    checkMixSeason24.checked = ((check & 0x2000) != 0)
+    checkMixSeason34.checked = ((check & 0x4000) != 0)
+    checkMixSeason44.checked = ((check & 0x8000) != 0)
 }
 
 export function getMixSeason() {
-  let check = 0;
-	/*
-  if (checkMixSeason1.checked) {
-    check |= 0x01
-  }
-  if (checkMixSeason2.checked) {
-    check |= 0x02
-  }
-  if (checkMixSeason3.checked) {
-    check |= 0x04
-  }
-  if (checkMixSeason4.checked) {
-    check |= 0x08
-  }
-  */
-  return check
+  let check = 0
+	
+	if (checkMixSeason11.checked) {
+    	check |= 0x0001
+  	}
+  	if (checkMixSeason21.checked) {
+    	check |= 0x0002
+  	}
+  	if (checkMixSeason31.checked) {
+    	check |= 0x0004
+  	}
+  	if (checkMixSeason41.checked) {
+    	check |= 0x0008
+  	}
+
+	if (checkMixSeason12.checked) {
+    	check |= 0x0010
+  	}
+  	if (checkMixSeason22.checked) {
+    	check |= 0x0020
+  	}
+  	if (checkMixSeason32.checked) {
+    	check |= 0x0040
+  	}
+  	if (checkMixSeason42.checked) {
+    	check |= 0x0080
+  	}
+
+	if (checkMixSeason13.checked) {
+    	check |= 0x0100
+  	}
+  	if (checkMixSeason23.checked) {
+    	check |= 0x0200
+  	}
+  	if (checkMixSeason33.checked) {
+    	check |= 0x0400
+  	}
+  	if (checkMixSeason43.checked) {
+    	check |= 0x0800
+  	}
+
+	if (checkMixSeason14.checked) {
+    	check |= 0x1000
+  	}
+  	if (checkMixSeason24.checked) {
+    	check |= 0x2000
+  	}
+  	if (checkMixSeason34.checked) {
+    	check |= 0x4000
+  	}
+  	if (checkMixSeason44.checked) {
+    	check |= 0x8000
+  	}
+	
+  	return check
 }
 
 export function setStartHH1(hh) {
