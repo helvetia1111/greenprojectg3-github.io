@@ -14,11 +14,10 @@ function dispSeasonSet() {
   	season1.style.display = 'block'
   	season2.style.display = 'block'
   	season3.style.display = 'block'
-	season40.style.display = 'block'
+	/*
   	if (gSeasonNum == 0) {
     	season41.style.display = 'block'
   	}
-	/*
   	else if (gSeasonNum == 1) {
     	season42.style.display = 'block'
   	}
@@ -53,9 +52,8 @@ function dispSeasonBack() {
 	season1.style.display = 'none'
   	season2.style.display = 'none'
   	season3.style.display = 'none'
-	season40.style.display = 'none'
- 	season41.style.display = 'none'
 	/*
+ 	season41.style.display = 'none'
  	season42.style.display = 'none'
   	season43.style.display = 'none'
   	season44.style.display = 'none'
@@ -104,9 +102,8 @@ function dispWeek() {
 	season1.style.display = 'none'
   	season2.style.display = 'none'
   	season3.style.display = 'none'
-	season40.style.display = 'none'
- 	season41.style.display = 'none'
 	/*
+ 	season41.style.display = 'none'
  	season42.style.display = 'none'
   	season43.style.display = 'none'
   	season44.style.display = 'none'
@@ -134,11 +131,10 @@ function dispWeekBack() {
 	season1.style.display = 'block'
   	season2.style.display = 'block'
   	season3.style.display = 'block'
-	season40.style.display = 'block'
+	/*
   	if (gSeasonNum == 0) {
     	season41.style.display = 'block'
   	}
-	/*
   	else if (gSeasonNum == 1) {
     	season42.style.display = 'block'
   	}
@@ -179,9 +175,8 @@ function dispOpeTime() {
 	season1.style.display = 'none'
   	season2.style.display = 'none'
   	season3.style.display = 'none'
-	season40.style.display = 'none'
- 	season41.style.display = 'none'
 	/*
+ 	season41.style.display = 'none'
  	season42.style.display = 'none'
   	season43.style.display = 'none'
   	season44.style.display = 'none'
@@ -215,11 +210,10 @@ function dispOpeTimeBack() {
 	season1.style.display = 'block'
   	season2.style.display = 'block'
   	season3.style.display = 'block'
-	season40.style.display = 'block'
+	/*
   	if (gSeasonNum == 0) {
     	season41.style.display = 'block'
   	}
-	/*
   	else if (gSeasonNum == 1) {
     	season42.style.display = 'block'
   	}
