@@ -2,10 +2,12 @@ const cmbStartMo = document.getElementById('startMo')
 const cmbStartDa = document.getElementById('startDa')
 const cmbStopMo = document.getElementById('stopMo')
 const cmbStopDa = document.getElementById('stopDa')
+/*
 const checkMixSeason1 = document.getElementById('mixSeason1')
 const checkMixSeason2 = document.getElementById('mixSeason2')
 const checkMixSeason3 = document.getElementById('mixSeason3')
 const checkMixSeason4 = document.getElementById('mixSeason4')
+*/
 const cmbStartHH1 = document.getElementById('startHH1')
 const cmbStartMM1 = document.getElementById('startMM1')
 const cmbStartHH2 = document.getElementById('startHH2')
@@ -52,14 +54,17 @@ export function getStopDa() {
 }
 
 export function setMixSeason(check) {
+	/*
 	checkMixSeason1.checked = ((check & 0x01) != 0)
     checkMixSeason2.checked = ((check & 0x02) != 0)
     checkMixSeason3.checked = ((check & 0x04) != 0)
     checkMixSeason4.checked = ((check & 0x08) != 0)
+	*/
 }
 
 export function getMixSeason() {
   let check = 0;
+	/*
   if (checkMixSeason1.checked) {
     check |= 0x01
   }
@@ -72,6 +77,7 @@ export function getMixSeason() {
   if (checkMixSeason4.checked) {
     check |= 0x08
   }
+  */
   return check
 }
 
@@ -152,10 +158,12 @@ export function disableSeason(dis) {
  	cmbStartDa.disabled = dis
   	cmbStopMo.disabled = dis
   	cmbStopDa.disabled = dis
+	/*
   	checkMixSeason1.disabled = dis
   	checkMixSeason2.disabled = dis
   	checkMixSeason3.disabled = dis
   	checkMixSeason4.disabled = dis
+	*/
   	cmbStartHH1.disabled = dis
   	cmbStartMM1.disabled = dis
   	cmbStartHH2.disabled = dis
